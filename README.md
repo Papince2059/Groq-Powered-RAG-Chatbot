@@ -28,8 +28,8 @@
 3. **Configure API Keys**
    - Create a `.env` file in the project root with your API keys:
      ```
-     OPENAI_API_KEY=your_openai_api_key_here
-     GOOGLE_API_KEY=your_google_api_key_here
+     # .env file
+    GROQ_API_KEY="your-groq-api-key-here"
      ```
 
 4. **Run the Application**
@@ -55,7 +55,7 @@
 +-------------------+         +-------------------+         +---------------------+
 |                   |         |                   |         |                     |
 |   User Interface  +-------->+   Streamlit App   +-------->+    AI Model/API     |
-|  (Web Browser)    |         |    (app.py)       |         | (Google AI/ChatGPT) |
+|  (Web Browser)    |         |    (app.py)       |         | (Groq) |
 |                   |         |                   |         |                     |
 +-------------------+         +-------------------+         +---------------------+
         |                            |                              |
@@ -82,7 +82,7 @@
 ---
 
 **Note:**
-- Only Google AI and ChatGPT are supported.
+- Only Groq are supported.
 - Make sure your API keys are valid and you have quota for the selected model.
 - If you switch models, the app will use the corresponding API key from `.env`.
 
@@ -90,4 +90,5 @@
 
 
 
-github link :  https://github.com/Papince2059/RAG_chatbot
+
+github link : https://github.com/Papince2059/Groq-Powered-RAG-Chatbot
