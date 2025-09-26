@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+PyPDF2
+requests
+beautifulsoup4
+langchain
+langchain-groq
+langchain-community
+faiss-cpu
+sentence-transformers
+InstructorEmbedding
+langchain-huggingface
